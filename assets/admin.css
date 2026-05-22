@@ -1,0 +1,11 @@
+.asan-lib .asan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:16px}
+.asan-lib .asan-card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.asan-lib .asan-card span{color:#6b7280;font-size:13px}
+.asan-lib .asan-card strong{font-size:28px}
+.asan-lib .asan-card.asan-warn strong{color:#b91c1c}
+.asan-lib .asan-form{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.asan-lib .asan-form input,.asan-lib .asan-form select{padding:6px 8px;min-width:160px}
+.asan-lib .asan-pill{padding:2px 8px;border-radius:999px;font-size:12px}
+.asan-lib .asan-ok{background:#dcfce7;color:#166534}
+.asan-lib .asan-warn{background:#fee2e2;color:#991b1b}
+.asan-lib .asan-info{background:#dbeafe;color:#1e40af}
